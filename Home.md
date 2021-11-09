@@ -1,6 +1,10 @@
-# Home
+A little intro - I'm a student at Uni currently and I was always interested in cryptography and especially elliptic curve cryptography (as you can see from my other repos), I found it quite difficult to find all the information on it especially once you get to <abbr title="Supersingular Isogeny Diffie Hellman">SIDH</abbr> which is quite conceptually difficult. This has lead me to create this repo so as to hopefully explain it better so that anyone like me who wished to understand it will find it slightly difficult to understand. It is meant to provide all the knowledge you need to have to go from the assumed knowledge (laid out in each document)
 
-A little intro - I'm a student at Uni currently and I was always interested in cryptography and especially elliptic curve cryptography (as you can see from my other repos), I found it quite difficult to find all the information on it especially once you get to SIDH which is quite conceptually difficult. This has lead me to create this repo so as to hopefully explain it better so that anyone like me who wished to understand it will find it slighly difficult to understand. It is meant to provide all the knowledge you need to have to go from the assumed knowledge (laid out in each document)
+## What the Hell are you on about
+
+Great question me :).
+
+Well
 
 
 
@@ -15,31 +19,14 @@ A little intro - I'm a student at Uni currently and I was always interested in c
 
 
 
+## What are the different pages for?
 
+Each page contains a list of references which are useful external links as I can't possibly hope to explain everything in these files
 
-
-
-
-
-
-
-
-
-
-
-
-
-## References <a name="References"></a>
-
-### Haskell <a name="ReferencesHaskell"></a>
-
-### Cryptography <a name="ReferencesCryptography"></a>
-
-### Elliptic Curve Cryptography <a name="ReferencesECC"></a>
-
- - [A video explanation of ECC (not mine just thought it was a good series) (also if you're generally interested in cryptography his other videos are also good)](https://youtube.com/playlist?list=PLUQANcrG3720AzBFM0eDKEyYtMM8FdcNX)
-
-### SIDH <a name="ReferencesSIDH"></a>
-
- - [A beginners guide to SSID (recommended after you understand ECC as a jumping off point for SIDH)](https://eprint.iacr.org/2019/1321.pdf)
- - [SIKE Spec (recommended for a in depth review of how it is practically performed)](https://sike.org/files/SIDH-spec.pdf)
+| Name									| Purpose 	|
+|---									|---		|
+| [Cryptography](Cryptography.md)		| Explain some of the cryptographic algorithms using elliptic curves as well as the principles behind them	|
+| [Elliptic Curve](Elliptic_Curve.md)	| Explain the maths behind elliptic curves (separate from general maths as it's rather more involved)	|
+| [General Maths](General_Maths.md)		| Explain the general basic maths principles behind some of the algorithms |
+| [Haskell](Haskell.md)					| Explain the more difficult parts of Haskell I used in this project |
+| [SIDH](SIDH.md)						| Explain the maths behind and the algorithm used in SIDH |
